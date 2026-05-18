@@ -1,5 +1,7 @@
 # 💫 About Me:
-Hi there 👋 I'm Tumelo Mbuyazi<br><br>🎓 ICT student at the University of Mpumalanga<br>💻 Passionate about software development, cybersecurity, Java programming, and system design<br>🚀 Interested in mobile apps, backend systems, tech innovation, and cybersecurity fundamentals<br><br>🔭 I’m currently working on<br>Java projects, software engineering assignments, and a Fuel Administration Application<br><br>👯 I’m looking to collaborate on<br>Open-source projects, Java applications, and beginner-friendly tech projects<br><br>🤝 I’m looking for help with<br>Improving my backend development skills and learning advanced cybersecurity concepts<br><br>🌱 I’m currently learning<br>Java, Android development, databases, software engineering, and cybersecurity principles<br><br>💬 Ask me about<br>Java programming, university tech projects, beginner coding tips, and cybersecurity basics<br><br>⚡ Fun fact<br>I enjoy turning assignment ideas into real working applications 🚀<br><br>
+Hi there 👋 I'm Tumelo Mbuyazi<br><br>🎓💻 ICT student Passionate about software development, cybersecurity, Java programming, and system design, and building real-world applications.<br>  
+🚀 Currently learning and developing projects in Java, web development, and software engineering.<br> 
+📚 Focused on improving my coding skills while creating clean, practical, and innovative solutions.<br>🚀 Interested in mobile apps, backend systems, tech innovation, and cybersecurity fundamentals <br>👯 I’m looking to collaborate on<br>Open-source projects, Java applications, and beginner-friendly tech projects<br>
 
 
 # 💻 Tech Stack:
