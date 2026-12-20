@@ -1,17 +1,26 @@
-# 💫 About Me:
-Hi there 👋 I'm Tumelo Mbuyazi<br><br>🎓💻 ICT student Passionate about software development, cybersecurity, Java programming, and system design, and building real-world applications.<br>  
-🚀 Currently learning and developing projects in Java, web development, and software engineering.<br> 
-📚 Focused on improving my coding skills while creating clean, practical, and innovative solutions.<br>🚀 Interested in mobile apps, backend systems, tech innovation, and cybersecurity fundamentals <br>👯 I’m looking to collaborate on<br>Open-source projects, Java applications, and beginner-friendly tech projects<br>
+# Tumelo Mbuyazi
 
+**Java developer · Android and desktop applications · South Africa**
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Tumelo-Mbuyazi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Tumelo-Mbuyazi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Tumelo-Mbuyazi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I study ICT Applications Development at the University of Mpumalanga. I build software for people on both sides of a transaction, from farmers managing orders to students buying produce. I’m looking for graduate and junior software development roles.
 
----
-[![](https://komarev.com/ghpvc/?username=Tumelo-Mbuyazi&icon=0&color=0)](https://visitcount.itsvg.in)
+## Selected projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) · Android
+
+Farmers list produce and manage incoming orders. Students can shop, track orders and complete agricultural courses. The app uses Firebase to keep order updates in sync across both roles.
+
+`Java` `Android` `Firebase Authentication` `Cloud Firestore`
+
+### [Fuel Management](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) · Desktop
+
+A JavaFX desktop app calculates a fuel quote from the selected vehicle, fuel type and quantity. The payment summary shows how a discount changes the final amount in rand.
+
+`Java` `JavaFX` `FXML`
+
+## More work
+
+- **Web development** · [HustleFix](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/HustleFix) · [Helping Paws](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Helping%20Paws) · [Delicious Discoveries](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Delicious-Discoveries)
+- **Python** · [FNB App Academy exercises](https://github.com/Tumelo-Mbuyazi/FNB_App_Academy_26/tree/main/Python_Lessons)
+
+I also enjoy helping first-year students work through programming problems. I’m interested in collaborating on Java and Android projects.
