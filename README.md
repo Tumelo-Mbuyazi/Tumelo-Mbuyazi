@@ -6,6 +6,10 @@ I build Android, desktop and web applications. My favourite part is designing ho
 
 I study ICT Applications Development and help first-year students work through programming problems. **Open to graduate and junior developer roles.**
 
+**[Explore my live portfolio ↗](https://tumelo-mbuyazi.github.io/Websites/)**
+
+[HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/) · [Helping Paws](https://tumelo-mbuyazi.github.io/Websites/Helping%20Paws/) · [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/)
+
 ## Languages & tools
 
 ![Java](https://img.shields.io/badge/Java-164E63?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-164E63?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-164E63?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-164E63?style=flat-square&logo=cplusplus&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-164E63?style=flat-square&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-164E63?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-164E63?style=flat-square&logo=css&logoColor=white)
