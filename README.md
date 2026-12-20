@@ -1,26 +1,26 @@
 # Tumelo Mbuyazi
 
-**Java developer · Android and desktop applications · South Africa**
+**Java & Android developer** · University of Mpumalanga · South Africa
 
-I study ICT Applications Development at the University of Mpumalanga. I build software for people on both sides of a transaction, from farmers managing orders to students buying produce. I’m looking for graduate and junior software development roles.
+I build Android, desktop and web applications. My favourite part is designing how people work together through software, like a student placing an order and a farmer updating it from another phone.
 
-## Selected projects
+I study ICT Applications Development and help first-year students work through programming problems. **Open to graduate and junior developer roles.**
 
-### [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) · Android
+## Languages & tools
 
-Farmers list produce and manage incoming orders. Students can shop, track orders and complete agricultural courses. The app uses Firebase to keep order updates in sync across both roles.
+![Java](https://img.shields.io/badge/Java-164E63?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-164E63?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-164E63?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-164E63?style=flat-square&logo=cplusplus&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-164E63?style=flat-square&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-164E63?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-164E63?style=flat-square&logo=css&logoColor=white)
 
-`Java` `Android` `Firebase Authentication` `Cloud Firestore`
+![Android Studio](https://img.shields.io/badge/Android%20Studio-524399?style=flat-square&logo=androidstudio&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-524399?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-524399?style=flat-square&logo=firebase&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-524399?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-524399?style=flat-square&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-524399?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-524399?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-524399?style=flat-square&logo=canva&logoColor=white)
 
-### [Fuel Management](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) · Desktop
+## Featured projects
 
-A JavaFX desktop app calculates a fuel quote from the selected vehicle, fuel type and quantity. The payment summary shows how a discount changes the final amount in rand.
+| Project | What you can explore | Built with |
+| --- | --- | --- |
+| [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Farmers manage produce and orders. Students track purchases, take quizzes and earn course certificates. | Java, Android, Firebase |
+| [Fuel Management](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) | Follow a fuel quote from vehicle selection to a payment summary in rand. | JavaFX, FXML |
+| [Web projects](https://github.com/Tumelo-Mbuyazi/Websites) | Explore a local jobs board, a dog adoption demo and a recipe collection. | HTML, CSS, JavaScript |
+| [FNB App Academy](https://github.com/Tumelo-Mbuyazi/FNB_App_Academy_26) | Twelve practical Python exercises organised into six units. | Python |
 
-`Java` `JavaFX` `FXML`
+## What I’m exploring
 
-## More work
-
-- **Web development** · [HustleFix](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/HustleFix) · [Helping Paws](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Helping%20Paws) · [Delicious Discoveries](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Delicious-Discoveries)
-- **Python** · [FNB App Academy exercises](https://github.com/Tumelo-Mbuyazi/FNB_App_Academy_26/tree/main/Python_Lessons)
-
-I also enjoy helping first-year students work through programming problems. I’m interested in collaborating on Java and Android projects.
+I’m interested in backend development and application security, especially how to give different users the right access to shared data.
