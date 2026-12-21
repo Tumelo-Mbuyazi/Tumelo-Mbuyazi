@@ -8,7 +8,7 @@ I study ICT Applications Development and help first-year students work through p
 
 **[Explore my live portfolio ↗](https://tumelo-mbuyazi.github.io/Websites/)**
 
-[StockRun](https://tumelo-mbuyazi.github.io/Websites/StockRun/) · [WaterDiary](https://tumelo-mbuyazi.github.io/Websites/WaterDiary/) · [QueueLens](https://tumelo-mbuyazi.github.io/Websites/QueueLens/) · [HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/) · [Helping Paws](https://tumelo-mbuyazi.github.io/Websites/Helping%20Paws/) · [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/)
+[Mahenyeni](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/) · [StockRun](https://tumelo-mbuyazi.github.io/Websites/StockRun/) · [WaterDiary](https://tumelo-mbuyazi.github.io/Websites/WaterDiary/) · [QueueLens](https://tumelo-mbuyazi.github.io/Websites/QueueLens/) · [HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/) · [Helping Paws](https://tumelo-mbuyazi.github.io/Websites/Helping%20Paws/) · [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/)
 
 ## Languages & tools
 
@@ -22,6 +22,7 @@ I study ICT Applications Development and help first-year students work through p
 
 | Project | What you can explore | Built with |
 | --- | --- | --- |
+| [Mahenyeni](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/) | Browse the catalogue and try the shopping bag. The [source code](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Mahenyeni) shows how the store handles quotes, orders and stock updates. | JavaScript, Supabase, PostgreSQL |
 | [StockRun](https://tumelo-mbuyazi.github.io/Websites/StockRun/) | Build a supplier list from shelf counts, wholesale pack sizes and a cash limit in rand. | JavaScript, service workers, CSV |
 | [WaterDiary](https://tumelo-mbuyazi.github.io/Websites/WaterDiary/) | Combine overlapping water interruptions into one duration and prepare a follow-up with municipal references. | JavaScript, local storage, interval merging |
 | [QueueLens](https://tumelo-mbuyazi.github.io/Websites/QueueLens/) | Compare response times across 360 synthetic support tickets and export a filtered report. | PostgreSQL, JavaScript, CSV |
@@ -31,8 +32,6 @@ I study ICT Applications Development and help first-year students work through p
 | [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/) | Adjust portions, plan a week and build a shopping list from the menu. | JavaScript, CSS, Supabase |
 | [Helping Paws](https://tumelo-mbuyazi.github.io/Websites/Helping%20Paws/) | Compare shortlisted dogs and prepare a shelter enquiry. | JavaScript, Supabase |
 | [FNB App Academy](https://github.com/Tumelo-Mbuyazi/FNB_App_Academy_26) | Twelve practical Python exercises organised into six units. | Python |
-
-[![Delicious Discoveries recipe collection](https://raw.githubusercontent.com/Tumelo-Mbuyazi/Websites/main/docs/screenshots/1366-Delicious-Discoveries.jpg)](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/)
 
 [Project screenshots](https://github.com/Tumelo-Mbuyazi/Websites#project-gallery) · [South African research and product decisions](https://github.com/Tumelo-Mbuyazi/Websites/blob/main/docs/research.md) · [Browser tests](https://github.com/Tumelo-Mbuyazi/Websites/actions/workflows/browser.yml) · [Database access checks](https://github.com/Tumelo-Mbuyazi/Websites/blob/main/database/check_access.sql)
 
