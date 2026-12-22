@@ -13,7 +13,7 @@ I study ICT Applications Development and help first-year students debug their pr
 | Project | What you can explore | Built with |
 | --- | --- | --- |
 | [Mahenyeni](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/) | Browse the catalogue and try the shopping bag. The [source code](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Mahenyeni) shows how the store handles quotes, orders and stock updates. | JavaScript, Supabase, PostgreSQL |
-| [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Farmers manage produce and orders. Students track purchases, take quizzes and earn course certificates. | Java, Android, Firebase |
+| [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Farmers manage produce and orders. Students track purchases, take quizzes and earn course certificates. [View nine screen designs](https://tumelo-mbuyazi.github.io/Websites/FarmLink/) | Java, Android, Firebase |
 | [HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/) | Post a job and review applications. Database policies keep applicant messages private. | Supabase Auth, SQL, JavaScript |
 | [Fuel Management](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) | Follow a fuel quote from vehicle selection to a payment summary in rand. | JavaFX, FXML |
 | [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/) | Adjust portions, plan a week and build a shopping list from the menu. | JavaScript, CSS, Supabase |
