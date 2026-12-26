@@ -1,25 +1,38 @@
 # Tumelo Mbuyazi
 
-**Software developer · Java, Android and web**
+**Software development & IT support** · Mbombela, South Africa
 
-Mbombela, South Africa · University of Mpumalanga
+I build Android apps in Java, analyse support tickets with SQL and design network labs. When I mentored first-year programmers, I helped them reproduce bugs and test their own fixes. I’ve put together a few problems below that you can try for yourself.
 
-I study ICT Applications Development and help first-year students debug their programs. I enjoy building software that connects people. In FarmLink, for example, a student can order produce and see when a farmer has it ready for collection.
+**Diploma in ICT (Applications Development)** · University of Mpumalanga · 2026
 
-**Open to graduate and junior developer roles.** [Explore my portfolio](https://tumelo-mbuyazi.github.io/Websites/) · [Get in touch](https://tumelo-mbuyazi.github.io/Websites/#contact)
+**Open to junior developer, application support and IT support roles.**
 
-## Featured projects
+[Portfolio](https://tumelo-mbuyazi.github.io/Websites/) · [CV (PDF)](https://tumelo-mbuyazi.github.io/Websites/portfolio/Tumelo_Mbuyazi_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/thabiso-junior-501435337/)
 
-| Project | What you can explore | Built with |
+## Explore the projects
+
+| Project | What to try | Tools |
 | --- | --- | --- |
-| [Mahenyeni](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/) | Browse the catalogue and try the shopping bag. The [source code](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Mahenyeni) shows how the store handles quotes, orders and stock updates. | JavaScript, Supabase, PostgreSQL |
-| [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Farmers manage produce and orders. Students track purchases, take quizzes and earn course certificates. [View nine screen designs](https://tumelo-mbuyazi.github.io/Websites/FarmLink/) | Java, Android, Firebase |
-| [HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/) | Post a job and review applications. Database policies keep applicant messages private. | Supabase Auth, SQL, JavaScript |
-| [Fuel Management](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) | Follow a fuel quote from vehicle selection to a payment summary in rand. | JavaFX, FXML |
-| [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/) | Adjust portions, plan a week and build a shopping list from the menu. | JavaScript, CSS, Supabase |
-| [Helping Paws](https://tumelo-mbuyazi.github.io/Websites/Helping%20Paws/) | Compare shortlisted dogs and prepare a shelter enquiry. | JavaScript, Supabase |
+| [LabWorks](https://tumelo-mbuyazi.github.io/Websites/LabWorks/) | Open the campus noticeboard as a guest, then ping the same server. Why does only one request get through? [Inspect the network rules](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/LabWorks) | Network simulation, VLANs, JavaScript |
+| [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Compare maize listings as a student, then look at how a farmer manages stock in the [Android design preview](https://tumelo-mbuyazi.github.io/Websites/FarmLink/). | Java, Android, Firebase |
+| [QueueLens](https://tumelo-mbuyazi.github.io/Websites/QueueLens/?week=1&ticket=1#tickets) | The first reply was on time. Why is the user already owed an update? Follow a simulated ticket from initial response to [handover](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/QueueLens). | SQL, PostgreSQL, JavaScript |
+| [Fuel Management](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) | Trace a fuel quote from vehicle selection to a simulated payment summary in rand. | JavaFX, FXML |
 
-[Project screenshots](https://github.com/Tumelo-Mbuyazi/Websites/#project-gallery) · [Browser tests](https://github.com/Tumelo-Mbuyazi/Websites/actions/workflows/browser.yml) · [Database access checks](https://github.com/Tumelo-Mbuyazi/Websites/blob/main/database/check_access.sql)
+## How I test my work
+
+For [HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/), my SQL tests use three accounts. One posts a job, one applies and the third tries to read the application. The test fails if the third account can see it or the person who posted the job can’t.
+
+[Database access checks](https://github.com/Tumelo-Mbuyazi/Websites/blob/main/database/check_access.sql) · [Browser tests](https://github.com/Tumelo-Mbuyazi/Websites/actions/workflows/browser.yml) · [Development notes](https://github.com/Tumelo-Mbuyazi/Websites/blob/main/docs/development.md)
+
+## More work
+
+- [WaterDiary](https://tumelo-mbuyazi.github.io/Websites/WaterDiary/) helps households log water outages and prepare a follow-up for the municipality.
+- [StockRun](https://tumelo-mbuyazi.github.io/Websites/StockRun/) turns shelf counts and a cash budget into a shopping list for a small shop.
+- [Mahenyeni](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/) is a client project in development. [View the code](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Mahenyeni).
+- [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/) helps users plan meals and adjust portions.
+- [Helping Paws](https://tumelo-mbuyazi.github.io/Websites/Helping%20Paws/) lets prospective adopters compare dogs and prepare a shelter enquiry.
+- [FNB App Academy](https://github.com/Tumelo-Mbuyazi/FNB_App_Academy_26) contains my Python exercises.
 
 ## Languages & tools
 
@@ -29,13 +42,4 @@ I study ICT Applications Development and help first-year students debug their pr
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-164E63?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-164E63?style=flat-square&logo=supabase&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-164E63?style=flat-square&logo=githubactions&logoColor=white)
 
-## More work
-
-- [StockRun](https://tumelo-mbuyazi.github.io/Websites/StockRun/) turns a shop’s shelf counts and cash budget into a list of packs to buy.
-- [WaterDiary](https://tumelo-mbuyazi.github.io/Websites/WaterDiary/) totals the time a household went without water and prepares a follow-up for the municipality.
-- [QueueLens](https://tumelo-mbuyazi.github.io/Websites/QueueLens/) shows which IT support teams missed their reply targets. Explore the 360 simulated tickets behind the charts.
-- [FNB App Academy](https://github.com/Tumelo-Mbuyazi/FNB_App_Academy_26) contains my Python exercises.
-
-## What I’m exploring
-
-I’m interested in backend development and application security, especially how to give different users the right access to shared data.
+[Project screenshots](https://github.com/Tumelo-Mbuyazi/Websites/#project-gallery) · [Get in touch](https://tumelo-mbuyazi.github.io/Websites/#contact)
