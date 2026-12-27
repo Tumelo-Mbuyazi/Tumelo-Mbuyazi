@@ -3,11 +3,11 @@
     <img width="100%" src="./assets/profile.svg" alt="Tumelo Mbuyazi · Software development and IT support · Mbombela, South Africa">
   </picture></a>
 
-I’m Tumelo, a software developer based in Mbombela, South Africa. I build Android apps in Java and web applications with JavaScript and PostgreSQL.
+I’m Tumelo, a software developer based in Mbombela, South Africa. I build Android apps with **Java and Firebase** and web applications with **JavaScript and PostgreSQL**.
 
-I’m developing an online store for **[Mahenyeni](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/)**. Delivery fees vary by address, so I designed a checkout that lets the owner quote the fee and the customer review the full cost before confirming an order.
+I use **SQL** to analyse support tickets and test which records each user can access. In my networking labs, I trace traffic between VLANs and test how a network recovers when a link fails.
 
-I also mentored first-year programmers at the University of Mpumalanga. I taught students how to reproduce errors, trace them back to the code and test their own fixes.
+As a student mentor, I helped first-year programmers reproduce bugs, trace them through the code and test their own fixes. That experience taught me how to explain technical problems in plain language.
 
 **Diploma in ICT (Applications Development)** · University of Mpumalanga · 2026
 
