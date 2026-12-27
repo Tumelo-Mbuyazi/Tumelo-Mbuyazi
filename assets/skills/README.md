@@ -1,0 +1,1 @@
+Logos from [Devicon](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6) under the [MIT licence](LICENSE.txt). The [JavaFX logo](https://github.com/openjfx/openjfx.github.io/blob/61318b46a824e4b280f2a2c0585fc9fe58b5fa13/images/javafx.png) comes from the OpenJFX project. All marks belong to their respective owners.
