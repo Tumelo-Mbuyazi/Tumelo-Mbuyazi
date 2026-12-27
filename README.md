@@ -1,8 +1,9 @@
-# Tumelo Mbuyazi
+<a href="https://tumelo-mbuyazi.github.io/Websites/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-still.svg">
+    <img width="100%" src="./assets/profile.svg" alt="Tumelo Mbuyazi · Software development and IT support · Mbombela, South Africa">
+  </picture></a>
 
-**Software development & IT support** · Mbombela, South Africa
-
-I build Android apps in Java, analyse support tickets with SQL and design network labs. When I mentored first-year programmers, I helped them reproduce bugs and test their own fixes. I’ve put together a few problems below that you can try for yourself.
+I’m building an online store for Mahenyeni, a South African retailer. I also build Android apps in Java, analyse support tickets with SQL and design network labs. When I mentored first-year programmers, I helped them reproduce bugs and test their own fixes.
 
 **Diploma in ICT (Applications Development)** · University of Mpumalanga · 2026
 
@@ -14,6 +15,7 @@ I build Android apps in Java, analyse support tickets with SQL and design networ
 
 | Project | What to try | Tools |
 | --- | --- | --- |
+| [Mahenyeni](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Mahenyeni) | [Watch the 30-second shop tour](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/films/#showcase) or try the [catalogue demo](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/). This client project is in development. | JavaScript, Supabase, PostgreSQL |
 | [LabWorks](https://tumelo-mbuyazi.github.io/Websites/LabWorks/) | Open the campus noticeboard as a guest, then ping the same server. Why does only one request get through? [Inspect the network rules](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/LabWorks) | Network simulation, VLANs, JavaScript |
 | [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Compare maize listings as a student, then look at how a farmer manages stock in the [Android design preview](https://tumelo-mbuyazi.github.io/Websites/FarmLink/). | Java, Android, Firebase |
 | [QueueLens](https://tumelo-mbuyazi.github.io/Websites/QueueLens/?week=1&ticket=1#tickets) | The first reply was on time. Why is the user already owed an update? Follow a simulated ticket from initial response to [handover](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/QueueLens). | SQL, PostgreSQL, JavaScript |
@@ -29,7 +31,6 @@ For [HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/), my SQL te
 
 - [WaterDiary](https://tumelo-mbuyazi.github.io/Websites/WaterDiary/) helps households log water outages and prepare a follow-up for the municipality.
 - [StockRun](https://tumelo-mbuyazi.github.io/Websites/StockRun/) turns shelf counts and a cash budget into a shopping list for a small shop.
-- [Mahenyeni](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/) is a client project in development. [View the code](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Mahenyeni).
 - [Delicious Discoveries](https://tumelo-mbuyazi.github.io/Websites/Delicious-Discoveries/) helps users plan meals and adjust portions.
 - [Helping Paws](https://tumelo-mbuyazi.github.io/Websites/Helping%20Paws/) lets prospective adopters compare dogs and prepare a shelter enquiry.
 - [FNB App Academy](https://github.com/Tumelo-Mbuyazi/FNB_App_Academy_26) contains my Python exercises.
