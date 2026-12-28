@@ -23,7 +23,17 @@ As a student mentor, I helped first-year programmers reproduce bugs, trace them 
 | [LabWorks](https://tumelo-mbuyazi.github.io/Websites/LabWorks/) | Open the campus noticeboard as a guest, then ping the same server. Why does only one request get through? [Inspect the network rules](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/LabWorks) | Network simulation, VLANs, JavaScript |
 | [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Compare maize listings as a student, then look at how a farmer manages stock in the [Android design preview](https://tumelo-mbuyazi.github.io/Websites/FarmLink/). | Java, Android, Firebase |
 | [QueueLens](https://tumelo-mbuyazi.github.io/Websites/QueueLens/?week=1&ticket=1#tickets) | The first reply was on time. Why is the user already owed an update? Follow a simulated ticket from initial response to [handover](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/QueueLens). | SQL, PostgreSQL, JavaScript |
-| [Fuel Management](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) | Trace a fuel quote from vehicle selection to a simulated payment summary in rand. | JavaFX, FXML |
+| [FuelSure](https://github.com/Tumelo-Mbuyazi/Fuel-Management-Application) | [Try a fuel quote](https://tumelo-mbuyazi.github.io/Websites/FuelSure/#quote) and see how a R30 discount changes the total. | JavaFX, FXML |
+
+## Mobile screens
+
+Select a picture to open its gallery.
+
+| [FuelSure](https://tumelo-mbuyazi.github.io/Websites/FuelSure/) · JavaFX project, mobile concept | [FarmLink](https://tumelo-mbuyazi.github.io/Websites/FarmLink/) · Android design preview |
+| --- | --- |
+| [![FuelSure mobile concepts showing litre selection, a blue Polo and a quote for R420](https://raw.githubusercontent.com/Tumelo-Mbuyazi/Websites/main/FuelSure/screens/cover.webp)](https://tumelo-mbuyazi.github.io/Websites/FuelSure/) | [![FarmLink farmer dashboard, sign-in and crop market](https://raw.githubusercontent.com/Tumelo-Mbuyazi/Websites/main/FarmLink/screens/cover.webp)](https://tumelo-mbuyazi.github.io/Websites/FarmLink/) |
+| **[FinLink](https://tumelo-mbuyazi.github.io/Websites/FinLink/preview/) · Flutter screenshots** | **[HustleFix](https://tumelo-mbuyazi.github.io/Websites/HustleFix/preview/) · Mobile concept for the job board** |
+| [![FinLink Flutter screens showing a spending chart, the available balance and savings goals](https://raw.githubusercontent.com/Tumelo-Mbuyazi/Websites/main/FinLink/screens/cover.webp)](https://tumelo-mbuyazi.github.io/Websites/FinLink/preview/) | [![HustleFix mobile concepts for estimating earnings, finding nearby work and reviewing a gardening job](https://raw.githubusercontent.com/Tumelo-Mbuyazi/Websites/main/HustleFix/screens/cover.webp)](https://tumelo-mbuyazi.github.io/Websites/HustleFix/preview/) |
 
 ## Languages & tools
 
