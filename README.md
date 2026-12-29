@@ -19,6 +19,7 @@ As a student mentor, I helped first-year programmers reproduce bugs, trace them 
 
 | Project | What to try | Tools |
 | --- | --- | --- |
+| [CyberShield](https://tumelo-mbuyazi.github.io/Websites/CyberShield/) | Investigate five failed sign-ins followed by a success. Review the evidence, save your decision and export an incident report. [Explore the local SOC service and tests](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/CyberShield). | React, Python, FastAPI, SQL |
 | [Mahenyeni](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/Mahenyeni) | [Watch the 30-second shop tour](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/films/#showcase) or try the [catalogue demo](https://tumelo-mbuyazi.github.io/Websites/Mahenyeni/). This client project is in development. | JavaScript, Supabase, PostgreSQL |
 | [LabWorks](https://tumelo-mbuyazi.github.io/Websites/LabWorks/) | Open the campus noticeboard as a guest, then ping the same server. Why does only one request get through? [Inspect the network rules](https://github.com/Tumelo-Mbuyazi/Websites/tree/main/LabWorks) | Network simulation, VLANs, JavaScript |
 | [FarmLink](https://github.com/Tumelo-Mbuyazi/FarmLink) | Compare maize listings as a student, then look at how a farmer manages stock in the [Android design preview](https://tumelo-mbuyazi.github.io/Websites/FarmLink/). | Java, Android, Firebase |
